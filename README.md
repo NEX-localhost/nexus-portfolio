@@ -16,7 +16,7 @@ Não há dependências de build ou instalação. A fonte DM Sans é carregada do
 - `projeto-template.html` — modelo para criar uma página individual para cada projeto.
 - `styles.css` — identidade visual, layout e responsividade.
 - `script.js` — menu mobile, ano automático e animações de entrada.
-- `assets/nexus-logo.png` — logo NEXUS recortada e preparada com fundo transparente.
+- `assets/img/nexus-logo.png` — logo NEXUS recortada e preparada com fundo transparente.
 
 ## Personalizações importantes
 
