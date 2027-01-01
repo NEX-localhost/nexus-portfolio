@@ -1,0 +1,15 @@
+Use o ícone svg ```myarr.svg``` rotacionando destas formas no HTML:
+
+```
+<!-- Apontando para baixo (90°) -->
+<img src="assets/svg/myrarr.svg" width="16" height="16" alt="" style="transform: rotate(90deg);">
+
+<!-- Apontando para a esquerda (180°) -->
+<img src="assets/svg/myrarr.svg" width="16" height="16" alt="" style="transform: rotate(180deg);">
+
+<!-- Apontando para cima (-90° ou 270°) -->
+<img src="assets/svg/myrarr.svg" width="16" height="16" alt="" style="transform: rotate(-90deg);">
+```
+
+
+OBS: O ÍCONE JÁ ESTÁ APONTANDO PARA A DIREITA
